@@ -1,0 +1,43 @@
+{
+  "name": "pimpek",
+  "version": "1.2.1",
+  "description": "PIMPEK - sprawiedliwe spacery psów w schronisku (QR na klatce, ranking najrzadziej wyprowadzanych)",
+  "license": "MIT",
+  "author": "WideScope Sp. z o.o. (https://widescope.pl)",
+  "homepage": "https://github.com/edytagutwierchowiec/pimpek#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edytagutwierchowiec/pimpek.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edytagutwierchowiec/pimpek/issues"
+  },
+  "keywords": [
+    "animal-shelter",
+    "dog-shelter",
+    "volunteers",
+    "qr-code",
+    "nonprofit",
+    "express",
+    "sqlite"
+  ],
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "demo": "node scripts/demo.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.5",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6"
+  }
+}

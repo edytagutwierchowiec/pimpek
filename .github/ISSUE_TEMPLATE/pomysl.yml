@@ -1,0 +1,24 @@
+name: Pomysł / Idea
+description: Czego brakuje Tobie albo Twojemu schronisku? / What's missing for you or your shelter?
+labels: [pomysł]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jaki problem chcesz rozwiązać?
+      description: Opisz sytuację z życia schroniska – kto, co robi i co przeszkadza.
+    validations:
+      required: true
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: Jak to mogłoby działać?
+  - type: dropdown
+    id: kto
+    attributes:
+      label: Kim jesteś?
+      options:
+        - Wolontariusz/ka
+        - Pracownik/czka lub administrator/ka schroniska
+        - Programista/ka
+        - Inna osoba

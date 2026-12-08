@@ -1,0 +1,22 @@
+node_modules/
+data/
+data-demo/
+.env
+archiwum/
+dist/
+
+# notatki wewnętrzne i ustawienia lokalne
+STATUS.md
+.claude/
+
+# pliki robocze skryptu zrzutów ekranu (profil przeglądarki, surowe zrzuty)
+scripts/edge/
+scripts/data/
+scripts/k*-raw.png
+scripts/k*.html
+scripts/podglad-landing.html
+
+# system
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,40 @@
+name: Błąd / Bug
+description: Coś nie działa tak, jak powinno. / Something doesn't work as expected.
+labels: [błąd]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dziękujemy za zgłoszenie! **Luk w zabezpieczeniach nie zgłaszaj tutaj** – użyj zakładki Security → Report a vulnerability.
+        Nie wklejaj adresów e-mail, haseł ani kluczy z pliku `.env`.
+  - type: textarea
+    id: co
+    attributes:
+      label: Co się stało?
+      description: Opisz krótko problem.
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak to powtórzyć?
+      placeholder: |
+        1. Wejdź na …
+        2. Kliknij …
+        3. Widzę …
+    validations:
+      required: true
+  - type: textarea
+    id: oczekiwane
+    attributes:
+      label: Co powinno się stać?
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja PIMPKA
+      placeholder: np. 1.2.1
+  - type: input
+    id: srodowisko
+    attributes:
+      label: Gdzie działa aplikacja i na czym ją oglądasz?
+      placeholder: np. MyDevil, Node 24; telefon z Androidem, Chrome
